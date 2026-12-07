@@ -27,6 +27,7 @@ export type WellnessEvent = {
 const sameUrl = (url: string): LocalText => ({ en: url, "zh-hk": url });
 
 export const eventImages: Record<string, string> = {
+  "kfbg-forest-therapy-19-december-2026": "/event-images/kfbg-forest-therapy-2026.jpg",
   "kfb-singing-bowl-yoga-retreat-2026": "/event-images/kfbg-singing-bowl-yoga-2026.jpg",
   "yogasala-christmas-yoga-intensive-2026": "/event-images/yogasala-christmas-yoga-2026.jpg",
   "sjs-beginner-yoga-4-december-2026": "/event-images/st-james-settlement-logo.png",
@@ -72,6 +73,7 @@ export const eventImages: Record<string, string> = {
 
 // Record the subject of organiser artwork and any reused venue photographs.
 export const eventImageAlts: Record<string, LocalText> = {
+  "kfbg-forest-therapy-19-december-2026": { en: "Kadoorie Farm and Botanic Garden Forest Therapy event artwork", "zh-hk": "嘉道理農場暨植物園森林浴活動官方圖片" },
   "kfb-singing-bowl-yoga-retreat-2026": { en: "Kadoorie Farm and Allpamama's Singing Bowl Yoga Retreat poster", "zh-hk": "嘉道理農場及 Allpamama 缽頌瑜伽靜修營官方海報" },
   "yogasala-christmas-yoga-intensive-2026": { en: "The Iyengar Yogaśālā's Christmas Yoga Intensive poster", "zh-hk": "艾揚格瑜伽舍聖誕三天瑜伽密集課程官方海報" },
   "sjs-beginner-yoga-4-december-2026": { en: "St. James' Settlement organiser logo", "zh-hk": "聖雅各福群會主辦機構標誌" },
@@ -85,6 +87,30 @@ export const eventImageAlts: Record<string, LocalText> = {
 };
 
 export const wellnessEvents: WellnessEvent[] = [
+  {
+    slug: "kfbg-forest-therapy-19-december-2026",
+    updatedAt: "2026-12-07",
+    title: { en: "Forest Therapy: A Healing Journey", "zh-hk": "森林浴：一趟療癒旅程" },
+    category: { en: "Forest therapy", "zh-hk": "森林浴" },
+    startDate: "2026-12-19T10:00:00+08:00",
+    endDate: "2026-12-19T13:00:00+08:00",
+    day: "19",
+    month: { en: "DEC", "zh-hk": "12月" },
+    monthKey: "2026-12",
+    monthHeading: { en: "December 2026", "zh-hk": "2026年12月" },
+    dateLabel: { en: "Saturday, 19 December 2026", "zh-hk": "2026年12月19日（星期六）" },
+    time: { en: "10am–1pm", "zh-hk": "上午10時至下午1時" },
+    location: { en: "Kadoorie Farm and Botanic Garden, Tai Po", "zh-hk": "大埔嘉道理農場暨植物園" },
+    address: { en: "Lam Kam Road, Tai Po, New Territories", "zh-hk": "新界大埔林錦公路" },
+    price: 325,
+    organizer: { en: "Kadoorie Farm and Botanic Garden", "zh-hk": "嘉道理農場暨植物園" },
+    description: {
+      en: "A guided, slow walk through the farm's forest, with sensory exercises and a forest tea gathering. For adults aged 18 and over; HK$325 includes admission. Places are limited to 20 and online registration is required at least three days ahead.",
+      "zh-hk": "由森林療癒嚮導帶領，慢行林間、打開感官，並以森林茶會作結。適合18歲或以上人士；港幣325元已包括入場費。每場限20人，須於活動前最少三天網上報名。",
+    },
+    status: { en: "Registration required; confirm availability", "zh-hk": "須預先報名；請確認名額" },
+    url: sameUrl("https://www.kfbg.org/tc/events/forest-therapy-a-healing-journey-at-kfbg-2026"),
+  },
   {
     slug: "kfb-singing-bowl-yoga-retreat-2026",
     updatedAt: "2026-11-25",
