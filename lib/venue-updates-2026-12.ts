@@ -2,6 +2,25 @@ import type { Listing } from "@/lib/data";
 
 export const venueUpdatesDecember2026: Listing[] = [
   {
+    name: { en: "Club Siena", "zh-hk": "海澄湖畔會所" },
+    updatedAt: "2026-12-21",
+    category: "movement",
+    additionalCategories: ["sauna"],
+    sports: ["pickleball", "swimming", "tennis", "gym"],
+    territory: "new-territories",
+    area: { en: "Discovery Bay", "zh-hk": "愉景灣" },
+    address: { en: "Siena Avenue, Discovery Bay, Lantau Island", "zh-hk": "大嶼山愉景灣海澄湖畔路" },
+    description: {
+      en: "A members' recreation club near Discovery Bay North Plaza. Its new indoor pickleball court opened in October 2026, alongside pools, tennis courts, fitness facilities and sauna. Membership or an accompanied member visit is required; ask the club about court bookings and hours.",
+      "zh-hk": "位於愉景灣北商場附近嘅會員康樂會所。2026年10月新設室內匹克球場，另有泳池、網球場、健身設施同桑拿。使用設施須持有會籍或由會員陪同；球場預約及開放時間請向會所查詢。",
+    },
+    tags: { en: ["Members' club", "Indoor pickleball", "Swimming", "Tennis", "Sauna"], "zh-hk": ["會員會所", "室內匹克球", "游泳", "網球", "桑拿"] },
+    url: "https://www.dbrc.hk/en/",
+    phone: "+852 2987 7382",
+    openingHours: { en: "Facility hours vary; confirm pickleball court times with the club", "zh-hk": "各項設施開放時間不同；匹克球場時間請向會所確認" },
+    source: "https://scadmin.hkri.com/en/Media-Centre/e-News/2026/202611-G-Discovery-Bay-Recreation-Club-WPC",
+  },
+  {
     name: { en: "Senses Studio — Tsim Sha Tsui", "zh-hk": "Senses Studio 尖沙咀" },
     updatedAt: "2026-12-07",
     category: "movement",
